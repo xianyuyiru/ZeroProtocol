@@ -1,0 +1,36 @@
+《零号协议》素材来源清单
+
+本清单区分已有素材、项目中生成的资源和后续调整。开发包名称为 ZeroProtocol_DevKit。以下原目录用于说明来源，提交文件位置见同目录 AssetMap.txt。文件一致表示逐字节比对相同，不能据此推断作者、授权或个人工作量。
+
+一、贴图和声音
+Art/Textures/T01_Floor.png → Unity/Assets/ZeroProtocol/Textures/T01_Floor.png
+Art/Textures/T02_Wall.png → Unity/Assets/ZeroProtocol/Textures/T02_Wall.png
+Art/Textures/T03_Metal.png → Unity/Assets/ZeroProtocol/Textures/T03_Metal.png
+Art/Textures/T04_Server.png → Unity/Assets/ZeroProtocol/Textures/T04_Server.png
+Art/Textures/T05_Terminal.png → Unity/Assets/ZeroProtocol/Textures/T05_Terminal.png
+Art/Textures/T06_Hazard.png → Unity/Assets/ZeroProtocol/Textures/T06_Hazard.png
+Art/Textures/T07_Sign.png → Unity/Assets/ZeroProtocol/Textures/T07_Sign.png
+Art/Textures/T08_Keycard.png → Unity/Assets/ZeroProtocol/Textures/T08_Keycard.png
+Art/Audio/Alarm.wav → Unity/Assets/ZeroProtocol/Audio/Alarm.wav
+Art/Audio/Error.wav → Unity/Assets/ZeroProtocol/Audio/Error.wav
+Art/Audio/Interact.wav → Unity/Assets/ZeroProtocol/Audio/Interact.wav
+Art/Audio/Success.wav → Unity/Assets/ZeroProtocol/Audio/Success.wav
+Art/AssistedRevision/T07_Directory.png → Unity/Assets/ZeroProtocol/Textures/T07_Directory.png
+8 张基础贴图沿用开发包图案，调整 PSD 图层顺序。T07_Directory 为后续使用 Photoshop 脚本生成的导视牌。
+SignalDrift.wav 由 Python 脚本合成，音乐文件见 Unity/Assets/ZeroProtocol/Resources/SignalDrift.wav。跑跳声及设备声由 PlayerController 和 LabFeedback 在运行时生成。
+
+二、模型与装配
+以下名称指工程内的制作目录。各组 FBX 与提交文件逐一比对，配套单件模型存放在 Design/MAX。
+Laboratory_v1（19 件）  AlarmLamp.fbx、CardReader.fbx、CeilingModule.fbx、Console.fbx、ContainmentPod.fbx、CoolingFan.fbx、CoolingUnit.fbx、DeskLamp.fbx、DoorModule.fbx、ExperimentTable.fbx、FloorModule.fbx、Keycard.fbx、Locker.fbx、PowerCabinet.fbx、PressurePlate.fbx、ServerRack.fbx、Sign.fbx、ToolCart.fbx、WallModule.fbx
+Observation_v1（3 件）  ObservationBench.fbx、ObservationDoorFrame.fbx、ObservationPanel.fbx
+SecurityRobot_v1（1 件）  SecurityRobot.fbx
+Fuse_v2（1 件）  Fuse.fbx
+基础模型使用开发包的 MaxScript。R07_Assembly.max 由单件模型装配，用于检查整体空间布局。
+
+三、UnityStarter 代码基础
+与初始文件一致  CircuitPuzzle.cs、DeviceAction.cs、EscapeTerminal.cs、EscapeZone.cs、Interactable.cs
+与同名初始文件存在差异  CoolingFeedback.cs、DrawerController.cs、ExitDoor.cs、FanMotor.cs、GameHUD.cs、GameSession.cs、LampSwitch.cs、PickupItem.cs、PlayerController.cs、PressureSensor.cs
+差异可能包括格式和逻辑调整。代码见 Unity/Assets/ZeroProtocol。
+
+四、其他素材与使用范围
+其他素材包的包名、作者、下载地址、许可条款及对应的文件尚未核实。沿用素材与来源不明的部分不作为个人原创成果申报。项目使用 AI 辅助制作、编程、测试与文档整理。

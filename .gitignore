@@ -1,0 +1,10 @@
+/Unity/Library/
+/Unity/Temp/
+/Unity/Logs/
+/Unity/UserSettings/
+/Unity/obj/
+/Unity/.vs/
+/Unity/*.csproj
+/Unity/*.sln*
+/Unity/Assets/_Recovery*
+*.log
